@@ -1,0 +1,114 @@
+body {
+    background: #f8f9fa;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+.topo {
+    background: linear-gradient(135deg, #ff914d, #ffb36b);
+    color: white;
+}
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: bold;
+    margin: 0 8px;
+}
+
+.nav-link:hover {
+    color: #ffe7d3 !important;
+}
+
+.banner-img {
+    height: 420px;
+    object-fit: cover;
+    filter: brightness(0.65);
+}
+
+.info-card,
+.produto-card,
+.servico-card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover,
+.produto-card:hover,
+.servico-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.produto-img {
+    height: 260px;
+    object-fit: contain;
+    padding: 20px;
+    background-color: #fff;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.preco {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ff6b35;
+    margin-bottom: 0;
+}
+
+.form-area {
+    background-color: white;
+}
+
+.resumo-box {
+    background: #fff4ec;
+    border-left: 5px solid #ff914d;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.btn-agendar {
+    background-color: #ff914d;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-weight: bold;
+}
+
+.btn-agendar:hover {
+    background-color: #e67932;
+    color: white;
+}
+
+.rodape {
+    background-color: #2f2f2f;
+    color: white;
+}
+
+.rodape h5 {
+    color: #ffb36b;
+}
+
+.rodape hr {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+h2 {
+    font-weight: bold;
+    color: #ff6b35;
+}
+
+@media (max-width: 768px) {
+    .banner-img {
+        height: 250px;
+    }
+
+    .produto-img {
+        height: 220px;
+    }
+}

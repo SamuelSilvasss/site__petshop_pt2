@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", function () {
         e.target.value = value;
     });
 
-    // Eventos para atualizar valor e exibir endereço
+    // Atualiza o valor e exibe o endereço
     servico.addEventListener("change", atualizarValor);
 
     teleBusca.addEventListener("change", function () {
@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const data = document.getElementById("dataAgendamento").value;
         const hora = document.getElementById("horaAgendamento").value;
 
-        // Mostra mensagem de sucesso
+        // Mostra a mensagem de sucesso
         mensagemSucesso.classList.remove("d-none");
         mensagemSucesso.innerHTML =
             "<strong>Agendamento realizado com sucesso!</strong><br>" +
@@ -101,7 +101,7 @@ document.addEventListener("DOMContentLoaded", function () {
         // Reseta o formulário
         form.reset();
 
-        // Reseta valor e campo de tele-busca
+        // Reseta o valor e o campo do tele-busca
         valorTotal.textContent = "Selecione o serviço e a forma de atendimento.";
         campoEnderecoBusca.style.display = "none";
 
